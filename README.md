@@ -2,10 +2,10 @@
 <!--                        HERO / HEADER                          -->
 <!-- ============================================================ -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,50:1A1730,100:7F77DD&height=260&section=header&text=Lakshya%20Dogra%20&#128126;&fontSize=48&fontColor=E8E6FF&fontAlignY=35&desc=ML%20Engineer%20%C2%B7%20Data%20Science%20Specialist&descAlignY=52&descSize=18&descColor=B8B4E8&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,50:0F1B33,100:2E86FF&height=260&section=header&text=Lakshya%20Dogra%20&#128126;&fontSize=48&fontColor=E6F2FF&fontAlignY=35&desc=ML%20Engineer%20%C2%B7%20Data%20Science%20Specialist&descAlignY=52&descSize=18&descColor=AFD4FF&animation=fadeIn" width="100%"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=1200&color=7F77DD&center=true&vCenter=true&width=650&lines=ML+Engineer+%7C+Data+Science+Specialist;Turning+raw+data+into+production-ready+models;Ex-Intern+%40+Mankind+Pharma;Currently%3A+building%2C+breaking%2C+rebuilding" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=1200&color=2E86FF&center=true&vCenter=true&width=650&lines=ML+Engineer+%7C+Data+Science+Specialist;Turning+raw+data+into+production-ready+models;Ex-Intern+%40+Mankind+Pharma;Currently%3A+building%2C+breaking%2C+rebuilding" alt="Typing SVG"/>
 </p>
 
 <p align="center">
@@ -13,13 +13,12 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>&nbsp;
-  <a href="https://YOUR_PORTFOLIO.dev"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" /></a>&nbsp;
-  <a href="https://twitter.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/Twitter-000000?style=flat-square&logo=x&logoColor=white" /></a>&nbsp;
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-7F77DD?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/lakshya0101"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/lakshyadogra/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>&nbsp;
+  <a href="mailto:lakshyadogra01@gmail.com"><img src="https://img.shields.io/badge/Email-2E86FF?style=flat-square&logo=gmail&logoColor=white" /></a>
 </p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:7F77DD,100:0A0A0A&height=2&width=100%" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E86FF,100:0A0A0A&height=2&width=100%" /></p>
 
 <!-- ============================================================ -->
 <!--                          ABOUT ME                             -->
@@ -39,7 +38,7 @@ I'm drawn to problems where the constraint isn't "can this work" but **"can this
    }
 ```
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,100:7F77DD&height=2&width=100%" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,100:2E86FF&height=2&width=100%" /></p>
 
 <!-- ============================================================ -->
 <!--                        TECH STACK                             -->
@@ -97,7 +96,7 @@ I'm drawn to problems where the constraint isn't "can this work" but **"can this
 </td></tr>
 </table>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:7F77DD,100:0A0A0A&height=2&width=100%" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E86FF,100:0A0A0A&height=2&width=100%" /></p>
 
 <!-- ============================================================ -->
 <!--                     FEATURED PROJECTS                         -->
@@ -116,7 +115,7 @@ I'm drawn to problems where the constraint isn't "can this work" but **"can this
 
 **Achievement:** Cut hallucination rate by 40% via re-ranking + citation grounding
 
-[`Repository`](https://github.com/lakshya/PROJECT_LINK) · [`Live Demo`](https://your-demo-link.dev)
+[`Repository`](https://github.com/lakshya0101/PROJECT_LINK) · [`Live Demo`](https://your-demo-link.dev)
 
 </td>
 <td width="50%" valign="top">
@@ -128,7 +127,7 @@ I'm drawn to problems where the constraint isn't "can this work" but **"can this
 
 **Achievement:** Automated a 12-step research workflow into a single prompt
 
-[`Repository`](https://github.com/lakshya/PROJECT_LINK) · [`Live Demo`](https://your-demo-link.dev)
+[`Repository`](https://github.com/lakshya0101/PROJECT_LINK) · [`Live Demo`](https://your-demo-link.dev)
 
 </td>
 </tr>
@@ -142,7 +141,7 @@ I'm drawn to problems where the constraint isn't "can this work" but **"can this
 
 **Achievement:** Reduced model retraining latency by 60%
 
-[`Repository`](https://github.com/lakshya/PROJECT_LINK) · [`Live Demo`](https://your-demo-link.dev)
+[`Repository`](https://github.com/lakshya0101/PROJECT_LINK) · [`Live Demo`](https://your-demo-link.dev)
 
 </td>
 <td width="50%" valign="top">
@@ -154,13 +153,13 @@ I'm drawn to problems where the constraint isn't "can this work" but **"can this
 
 **Achievement:** 3x inference speedup via quantization + pruning
 
-[`Repository`](https://github.com/lakshya/PROJECT_LINK) · [`Live Demo`](https://your-demo-link.dev)
+[`Repository`](https://github.com/lakshya0101/PROJECT_LINK) · [`Live Demo`](https://your-demo-link.dev)
 
 </td>
 </tr>
 </table>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,100:7F77DD&height=2&width=100%" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,100:2E86FF&height=2&width=100%" /></p>
 
 <!-- ============================================================ -->
 <!--                       CURRENT FOCUS                            -->
@@ -183,7 +182,7 @@ I'm drawn to problems where the constraint isn't "can this work" but **"can this
 </tr>
 </table>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:7F77DD,100:0A0A0A&height=2&width=100%" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E86FF,100:0A0A0A&height=2&width=100%" /></p>
 
 <!-- ============================================================ -->
 <!--                    GITHUB ANALYTICS                            -->
@@ -193,31 +192,31 @@ I'm drawn to problems where the constraint isn't "can this work" but **"can this
 
 <table align="center">
 <tr>
-<td><img src="https://github-readme-stats.vercel.app/api?username=lakshya&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D0B1E&title_color=7F77DD&icon_color=7F77DD&text_color=C9C6EA" /></td>
-<td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshya&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D0B1E&title_color=7F77DD&text_color=C9C6EA" /></td>
+<td><img src="https://github-readme-stats.vercel.app/api?username=lakshya0101&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0A1420&title_color=2E86FF&icon_color=2E86FF&text_color=BFE0FF" /></td>
+<td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshya0101&layout=compact&theme=tokyonight&hide_border=true&bg_color=0A1420&title_color=2E86FF&text_color=BFE0FF" /></td>
 </tr>
 </table>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=lakshya&theme=tokyonight&hide_border=true&background=0D0B1E&ring=7F77DD&fire=7F77DD&currStreakLabel=C9C6EA" />
+  <img src="https://streak-stats.demolab.com?user=lakshya0101&theme=tokyonight&hide_border=true&background=0A1420&ring=2E86FF&fire=2E86FF&currStreakLabel=BFE0FF" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lakshya&theme=tokyo-night&hide_border=true&bg_color=0D0B1E&color=C9C6EA&line=7F77DD&point=E8E6FF&area=true&area_color=7F77DD" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lakshya0101&theme=tokyo-night&hide_border=true&bg_color=0A1420&color=BFE0FF&line=2E86FF&point=E6F2FF&area=true&area_color=2E86FF" width="100%"/>
 </p>
 
 <!-- Contribution Snake -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/lakshya/lakshya/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+  <img src="https://raw.githubusercontent.com/lakshya0101/lakshya0101/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=lakshya&style=flat-square&color=7F77DD&label=Profile+Views" />
-  <img src="https://img.shields.io/github/followers/lakshya?style=flat-square&color=7F77DD&label=Followers" />
-  <img src="https://img.shields.io/github/stars/lakshya?style=flat-square&color=7F77DD&label=Stars" />
+  <img src="https://komarev.com/ghpvc/?username=lakshya0101&style=flat-square&color=2E86FF&label=Profile+Views" />
+  <img src="https://img.shields.io/github/followers/lakshya0101?style=flat-square&color=2E86FF&label=Followers" />
+  <img src="https://img.shields.io/github/stars/lakshya0101?style=flat-square&color=2E86FF&label=Stars" />
 </p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,100:7F77DD&height=2&width=100%" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,100:2E86FF&height=2&width=100%" /></p>
 
 <!-- ============================================================ -->
 <!--                       ACHIEVEMENTS                             -->
@@ -234,11 +233,11 @@ I'm drawn to problems where the constraint isn't "can this work" but **"can this
 <tr><td align="center">📰</td><td><b>Publications</b><br/><sub>Technical writing on Medium / Substack — [link]</sub></td></tr>
 </table>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:7F77DD,100:0A0A0A&height=2&width=100%" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E86FF,100:0A0A0A&height=2&width=100%" /></p>
 
 <!-- GitHub Trophies -->
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=lakshya&theme=algolia&no-frame=true&no-bg=true&margin-w=12&column=7" />
+  <img src="https://github-profile-trophy.vercel.app/?username=lakshya0101&theme=algolia&no-frame=true&no-bg=true&margin-w=12&column=7" />
 </p>
 
 <!-- ============================================================ -->
@@ -259,7 +258,7 @@ I'm drawn to problems where the constraint isn't "can this work" but **"can this
 </table>
 <br/>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,100:7F77DD&height=2&width=100%" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,100:2E86FF&height=2&width=100%" /></p>
 
 <!-- ============================================================ -->
 <!--                          CONNECT                               -->
@@ -268,17 +267,15 @@ I'm drawn to problems where the constraint isn't "can this work" but **"can this
 ### <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="28"/> Let's Connect
 
 <p align="center">
-  <a href="https://github.com/lakshya"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/YOUR_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://YOUR_PORTFOLIO.dev"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://twitter.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-7F77DD?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/lakshya0101"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/lakshyadogra/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:lakshyadogra01@gmail.com"><img src="https://img.shields.io/badge/Email-2E86FF?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 <!-- ============================================================ -->
 <!--                          FOOTER                                -->
 <!-- ============================================================ -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F77DD,50:1A1730,100:0A0A0A&height=150&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E86FF,50:0F1B33,100:0A0A0A&height=150&section=footer" width="100%"/>
 
 <p align="center"><sub>Designed with intent · Built with curiosity · Shipped with care</sub></p>
