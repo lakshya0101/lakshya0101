@@ -1,16 +1,45 @@
-## Hi there 👋
+# Lakshya Dogra
 
-<!--
-**lakshya0101/lakshya0101** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Machine Learning Engineer** · LLMs · Data Science · Backend Systems
 
-Here are some ideas to get you started:
+[📄 Resume](link) · [💼 LinkedIn](link) · [✉️ Email](link)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Highlights
+
+- **Data Analyst Intern** @ Mankind Pharma · Building AI-powered automation systems
+- **Freight Agreement Automation** · Intelligent document processing with NLP
+- **Medical Sales Forecasting** · SARIMAX models + time-series analysis
+- **Amazon Hackathon Qualifier** · Finalist, Digital Innovation
+- **PwC Launchpad Program** · Selected candidate for next-gen consulting track
+
+---
+
+## About Me
+
+Building machine learning and LLM applications that solve real-world business problems.
+
+I'm a final-year Computer Science student (Data Science specialization) at Manipal University Jaipur. 
+As a Data Analyst Intern at Mankind Pharma, I design and deploy AI systems for forecasting, 
+automation, and intelligent decision-making.
+
+My work bridges data science, LLM engineering, and backend systems—from prompt optimization 
+and retrieval-augmented generation to production ML pipelines.
+
+---
+
+## What I Do
+
+- **Develop ML systems** for forecasting, classification, and time-series analysis
+- **Engineer LLM applications** including prompt optimization, RAG pipelines, and multi-agent workflows
+- **Build backend services** and data pipelines that support ML in production
+- **Design end-to-end solutions** from data ingestion to model deployment
+
+---
+
+## Currently Exploring
+
+Scalable ML architectures, inference optimization, and production LLM workflows.
+
+---
