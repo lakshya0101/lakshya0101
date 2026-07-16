@@ -248,16 +248,6 @@ I'm drawn to problems where the constraint isn't "can this work" but **"can this
 <table align="center">
 <tr><td align="center">
 
-### 💭 Developer Philosophy
-
-<h2><i>"The best model is the one that ships — everything else is a research note."</i></h2>
-
-<p><sub>I optimize for clarity over cleverness, simplicity over scale-for-its-own-sake,<br/>and shipped systems over perfect ones. Learning never stops; neither does iterating.</sub></p>
-
-</td></tr>
-</table>
-<br/>
-
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,100:2E86FF&height=2&width=100%" /></p>
 
 <!-- ============================================================ -->
