@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://media1.tenor.com/m/C1r3YSmu4IQAAAAC/coding.gif" width="420" alt="Coding animation"/>
+  <img src="https://media1.tenor.com/m/C1r3YSmu4IQAAAAC/coding.gif" width="100%" alt="Coding animation"/>
 </p>
 
 <p align="center">
@@ -250,9 +250,9 @@ I'm drawn to problems where the constraint isn't "can this work" but **"can this
 
 ### 💭 Developer Philosophy
 
-<i>"The best model is the one that ships — everything else is a research note."</i>
+<h2><i>"The best model is the one that ships — everything else is a research note."</i></h2>
 
-<sub>I optimize for clarity over cleverness, simplicity over scale-for-its-own-sake,<br/>and shipped systems over perfect ones. Learning never stops; neither does iterating.</sub>
+<p><sub>I optimize for clarity over cleverness, simplicity over scale-for-its-own-sake,<br/>and shipped systems over perfect ones. Learning never stops; neither does iterating.</sub></p>
 
 </td></tr>
 </table>
