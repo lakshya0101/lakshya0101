@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExaDJ1bmljMXMxazJrMmMzMHBqd2dlZDJjODJsbmt3a2Z5MHBjbWYzNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/wv1RNuvWMjQ10bzExO/giphy.gif" width="420" alt="AI visualization"/>
+  <img src="https://media1.tenor.com/m/C1r3YSmu4IQAAAAC/coding.gif" width="420" alt="Coding animation"/>
 </p>
 
 <p align="center">
