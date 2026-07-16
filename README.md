@@ -2,16 +2,14 @@
 <!--                        HERO / HEADER                          -->
 <!-- ============================================================ -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,50:1A1730,100:7F77DD&height=260&section=header&text=Akkshita%20&#128126;&fontSize=52&fontColor=E8E6FF&fontAlignY=35&desc=AI%2FML%20Engineer%20%C2%B7%20Building%20Intelligent%20Systems&descAlignY=52&descSize=18&descColor=B8B4E8&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,50:1A1730,100:7F77DD&height=260&section=header&text=Lakshya%20Dogra%20&#128126;&fontSize=48&fontColor=E8E6FF&fontAlignY=35&desc=ML%20Engineer%20%C2%B7%20Data%20Science%20Specialist&descAlignY=52&descSize=18&descColor=B8B4E8&animation=fadeIn" width="100%"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=1200&color=7F77DD&center=true&vCenter=true&width=650&lines=Designing+systems+that+reason%2C+not+just+react;Turning+research+papers+into+production+code;LLMs+%7C+RAG+%7C+Agentic+AI+%7C+MLOps;Currently%3A+building%2C+breaking%2C+rebuilding" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=1200&color=7F77DD&center=true&vCenter=true&width=650&lines=ML+Engineer+%7C+Data+Science+Specialist;Turning+raw+data+into+production-ready+models;Ex-Intern+%40+Mankind+Pharma;Currently%3A+building%2C+breaking%2C+rebuilding" alt="Typing SVG"/>
 </p>
 
 <p align="center">
-  <a href="https://www.wallpaperengine.space/wallpaper/super-mario-gaming-room">
-    <img src="http://static1.squarespace.com/static/5fe4caeadae61a2f19719512/t/673f9fabef6abe0c237d8a32/1732222894429/12.jpg" width="420" alt="Super Mario Gaming Room"/>
-  </a>
+  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExaDJ1bmljMXMxazJrMmMzMHBqd2dlZDJjODJsbmt3a2Z5MHBjbWYzNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/wv1RNuvWMjQ10bzExO/giphy.gif" width="420" alt="AI visualization"/>
 </p>
 
 <p align="center">
@@ -29,14 +27,14 @@
 
 ### <img src="https://media.giphy.com/media/WFZvB7VIXBgiz3oDXE/giphy.gif" width="28"/> About Me
 
-I build systems that sit at the boundary between **research and production** — taking ideas from papers on attention mechanisms and reinforcement learning and shaping them into pipelines that actually ship. My work centers on **LLM engineering, retrieval-augmented generation, and applied deep learning**, with a growing focus on **agentic architectures** that can plan, use tools, and reason over multi-step tasks.
+I build systems that sit at the boundary between **research and production** — taking ideas from papers on machine learning and statistical modeling and shaping them into pipelines that actually ship. My work centers on **data science and machine learning engineering**, with hands-on experience gained during my internship at **Mankind Pharma**, where I worked on real-world data pipelines and applied ML solutions.
 
 I'm drawn to problems where the constraint isn't "can this work" but **"can this work reliably, at scale, under real data"** — that's where most ML projects actually fail, and where I spend most of my time.
 
 ```
    long_term_vision = {
-       "near_term"  : "Ship production-grade GenAI systems with measurable impact",
-       "mid_term"   : "Contribute to open-source AI infrastructure and agentic frameworks",
+       "near_term"  : "Ship production-grade data science & ML systems with measurable impact",
+       "mid_term"   : "Deepen expertise in applied ML across industry-scale datasets",
        "north_star" : "Build AI systems that meaningfully extend human capability"
    }
 ```
@@ -118,7 +116,7 @@ I'm drawn to problems where the constraint isn't "can this work" but **"can this
 
 **Achievement:** Cut hallucination rate by 40% via re-ranking + citation grounding
 
-[`Repository`](https://github.com/Akkshita06/PROJECT_LINK) · [`Live Demo`](https://your-demo-link.dev)
+[`Repository`](https://github.com/lakshya/PROJECT_LINK) · [`Live Demo`](https://your-demo-link.dev)
 
 </td>
 <td width="50%" valign="top">
@@ -130,7 +128,7 @@ I'm drawn to problems where the constraint isn't "can this work" but **"can this
 
 **Achievement:** Automated a 12-step research workflow into a single prompt
 
-[`Repository`](https://github.com/Akkshita06/PROJECT_LINK) · [`Live Demo`](https://your-demo-link.dev)
+[`Repository`](https://github.com/lakshya/PROJECT_LINK) · [`Live Demo`](https://your-demo-link.dev)
 
 </td>
 </tr>
@@ -144,7 +142,7 @@ I'm drawn to problems where the constraint isn't "can this work" but **"can this
 
 **Achievement:** Reduced model retraining latency by 60%
 
-[`Repository`](https://github.com/Akkshita06/PROJECT_LINK) · [`Live Demo`](https://your-demo-link.dev)
+[`Repository`](https://github.com/lakshya/PROJECT_LINK) · [`Live Demo`](https://your-demo-link.dev)
 
 </td>
 <td width="50%" valign="top">
@@ -156,7 +154,7 @@ I'm drawn to problems where the constraint isn't "can this work" but **"can this
 
 **Achievement:** 3x inference speedup via quantization + pruning
 
-[`Repository`](https://github.com/Akkshita06/PROJECT_LINK) · [`Live Demo`](https://your-demo-link.dev)
+[`Repository`](https://github.com/lakshya/PROJECT_LINK) · [`Live Demo`](https://your-demo-link.dev)
 
 </td>
 </tr>
@@ -195,28 +193,28 @@ I'm drawn to problems where the constraint isn't "can this work" but **"can this
 
 <table align="center">
 <tr>
-<td><img src="https://github-readme-stats.vercel.app/api?username=Akkshita06&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D0B1E&title_color=7F77DD&icon_color=7F77DD&text_color=C9C6EA" /></td>
-<td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akkshita06&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D0B1E&title_color=7F77DD&text_color=C9C6EA" /></td>
+<td><img src="https://github-readme-stats.vercel.app/api?username=lakshya&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D0B1E&title_color=7F77DD&icon_color=7F77DD&text_color=C9C6EA" /></td>
+<td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshya&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D0B1E&title_color=7F77DD&text_color=C9C6EA" /></td>
 </tr>
 </table>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Akkshita06&theme=tokyonight&hide_border=true&background=0D0B1E&ring=7F77DD&fire=7F77DD&currStreakLabel=C9C6EA" />
+  <img src="https://streak-stats.demolab.com?user=lakshya&theme=tokyonight&hide_border=true&background=0D0B1E&ring=7F77DD&fire=7F77DD&currStreakLabel=C9C6EA" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Akkshita06&theme=tokyo-night&hide_border=true&bg_color=0D0B1E&color=C9C6EA&line=7F77DD&point=E8E6FF&area=true&area_color=7F77DD" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lakshya&theme=tokyo-night&hide_border=true&bg_color=0D0B1E&color=C9C6EA&line=7F77DD&point=E8E6FF&area=true&area_color=7F77DD" width="100%"/>
 </p>
 
 <!-- Contribution Snake -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Akkshita06/Akkshita06/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+  <img src="https://raw.githubusercontent.com/lakshya/lakshya/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Akkshita06&style=flat-square&color=7F77DD&label=Profile+Views" />
-  <img src="https://img.shields.io/github/followers/Akkshita06?style=flat-square&color=7F77DD&label=Followers" />
-  <img src="https://img.shields.io/github/stars/Akkshita06?style=flat-square&color=7F77DD&label=Stars" />
+  <img src="https://komarev.com/ghpvc/?username=lakshya&style=flat-square&color=7F77DD&label=Profile+Views" />
+  <img src="https://img.shields.io/github/followers/lakshya?style=flat-square&color=7F77DD&label=Followers" />
+  <img src="https://img.shields.io/github/stars/lakshya?style=flat-square&color=7F77DD&label=Stars" />
 </p>
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,100:7F77DD&height=2&width=100%" /></p>
@@ -228,7 +226,8 @@ I'm drawn to problems where the constraint isn't "can this work" but **"can this
 ### <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="28"/> Achievements
 
 <table>
-<tr><td width="6%" align="center">🏆</td><td><b>Hackathon Wins</b><br/><sub>Winner — [Hackathon Name] (2025) · Top 3 — [Hackathon Name] (2024)</sub></td></tr>
+<tr><td width="6%" align="center">💼</td><td><b>Experience</b><br/><sub>ML Engineer Intern — Mankind Pharma (2 months) · Applied data science & ML pipelines to real-world pharma data</sub></td></tr>
+<tr><td align="center">🏆</td><td><b>Hackathon Wins</b><br/><sub>Winner — [Hackathon Name] (2025) · Top 3 — [Hackathon Name] (2024)</sub></td></tr>
 <tr><td align="center">📜</td><td><b>Certifications</b><br/><sub>Deep Learning Specialization — DeepLearning.AI · AWS ML Specialty</sub></td></tr>
 <tr><td align="center">🔬</td><td><b>Research</b><br/><sub>Co-authored a paper on [topic] — [Conference/Venue, Year]</sub></td></tr>
 <tr><td align="center">🌱</td><td><b>Open Source</b><br/><sub>Active contributor to [project] · Maintainer of [repo]</sub></td></tr>
@@ -239,7 +238,7 @@ I'm drawn to problems where the constraint isn't "can this work" but **"can this
 
 <!-- GitHub Trophies -->
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Akkshita06&theme=algolia&no-frame=true&no-bg=true&margin-w=12&column=7" />
+  <img src="https://github-profile-trophy.vercel.app/?username=lakshya&theme=algolia&no-frame=true&no-bg=true&margin-w=12&column=7" />
 </p>
 
 <!-- ============================================================ -->
@@ -269,7 +268,7 @@ I'm drawn to problems where the constraint isn't "can this work" but **"can this
 ### <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="28"/> Let's Connect
 
 <p align="center">
-  <a href="https://github.com/Akkshita06"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/lakshya"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://linkedin.com/in/YOUR_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://YOUR_PORTFOLIO.dev"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://twitter.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
